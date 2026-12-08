@@ -1,0 +1,83 @@
+title:Glow Prow Comprehensive Test & Example Wishlist
+description:A comprehensive, all-category reference wishlist covering prime weapons (culverins, demicannons, mortars, torpedoes, sea fire) with tiered modifications (basic/advanced/special/mythic), legendary armor (Black Prince, Ouroboros), major and tactical furniture, capital hulls, rare ascension materials, and event chests, showcasing perk and mod combinations.
+version:1.2.0
+author:Glow Prow Team
+author_url:https://github.com/GlowProw/glow-prow-wishlist
+update_url:https://raw.githubusercontent.com/GlowProw/glow-prow-wishlist/main/test-wishlist/wishlist.en-US.txt
+update_url:https://cdn.jsdelivr.net/gh/GlowProw/glow-prow-wishlist@main/test-wishlist/wishlist.en-US.txt
+
+//notes: Capital Ships & Fleet Roles tags:ships,build,pvp,pve
+wishlist:item=brigantine#notes: Brigantine - Ramming pursuer with exceptional speed and flooding damage synergy
+wishlist:item=snow#notes: Snow - Steadfast tank hull with rapid brace recovery and endurance
+wishlist:item=sambuk#notes: Sambuk - Scorcher specialist with immense burning damage and area ablaze
+wishlist:item=barque#notes: Barque - Fleet healer and sustained expedition flagship with passive repairs
+wishlist:item=padewakang#notes: Padewakang - Explosive siege bombardment powerhouse with amplified radius
+wishlist:item=cutter#notes: Cutter - Agile light support vessel with continuous friendly hull mending
+
+----
+
+//notes: Culverins with Tiered Modifications tags:weapons,culverin,pvp,pve
+wishlist:item=culverin1&mods=basic.antiBlast,advanced.antiBlast,special.antiBlast#notes: Culverin I - Anti-blast modification test set
+wishlist:item=culverin2&mods=basic.antiBlast,advanced.antiBlast,special.antiBlast#notes: Culverin II - Mid-tier triple anti-blast setup
+wishlist:item=culverin3&mods=basic.antiBlast,advanced.antiBlast,special.antiBlast#notes: Culverin III - High-tier maximum anti-blast setup
+wishlist:item=tearingCulverin3&perks=tearing&mods=basic.antiBlast,advanced.rapidReload#notes: Tearing Culverin III - Built-in tearing perk with rapid reload mod
+wishlist:item=basilisk3&perks=raider,piercing&mods=basic.firepower,advanced.direPiercing,special.deathblow#notes: Basilisk III - Raider and piercing perks with dire piercing and deathblow mods
+wishlist:item=thunderDragonCannon&perks=superheated,tearing&mods=special.deathblow#notes: Thunder Dragon Cannon - Superheated and tearing perks with special deathblow mod, deadly on multi-gun broadsides
+wishlist:item=fireCulverin3&perks=burning&mods=basic.incendiary,advanced.swift#notes: Fire Culverin III - Burning perk with incendiary and swift mods
+
+----
+
+//notes: Demicannons & Close-Range Flooding tags:weapons,demicannon,brawling,flooding
+wishlist:item=demicannon3&mods=basic.firepower,advanced.firepower#notes: Demicannon III - Basic and advanced firepower mods for point-blank shredding
+wishlist:item=floodingDemicannon3&perks=flooding&mods=basic.flood,advanced.direFlooding#notes: Flooding Demicannon III - Rapid flooding application with dire flooding mod
+wishlist:item=carronade&perks=flooding,piercing&mods=advanced.direFlooding,special.deathblow#notes: Carronade - Dual flooding and piercing perks with dire flooding and deathblow
+
+----
+
+//notes: Artillery, Mortars, Torpedoes & Sea Fire tags:weapons,artillery,siege,distance
+wishlist:item=twinWinchBallista&perks=piercing,unison&mods=advanced.direPiercing,special.deathblow#notes: Twin Winch Ballista - Long-range piercing sniper with charged weakpoint burst
+wishlist:item=leFleau&perks=explosive&mods=basic.direExplosive,advanced.antiBlast#notes: Le Fléau - Launches deadly toxic cloud and explosive blast
+wishlist:item=leopold3&perks=blast&mods=basic.direExplosive,advanced.direExplosive#notes: Leopold III - High-angle area bombardment mortar with explosive mods
+wishlist:item=dardanellesGun&perks=unison,explosive&mods=advanced.firepower,special.deathblow#notes: Dardanelles Gun - Quad-barrel bombard with unison salvo and lethal power
+wishlist:item=rahmasLegacy&perks=flooding&mods=basic.swift,advanced.direFlooding#notes: Rahma's Legacy - High-speed torpedo causing severe catastrophic flooding
+wishlist:item=blueSpecter&perks=burning,superheated&mods=basic.incendiary#notes: Blue Specter - Frontal superheated sea fire melting enemy armor
+
+----
+
+//notes: Legendary Ship Armor & Protection tags:armor,defense,pvp,survivability
+wishlist:item=blackPrince#notes: Black Prince - Unlocks 50% damage reduction when hull drops below 33%
+wishlist:item=ouroboros#notes: Ouroboros - Restores hull health upon successful braces, ideal for solo endurance
+wishlist:item=wrathfulWard#notes: Wrathful Ward - Releases poisonous clouds upon taking hits, punishing ramming ships
+wishlist:item=wailingWard#notes: Wailing Ward - Provides superior immunity against toxic clouds and plague damage
+wishlist:item=royalCustodian#notes: Royal Custodian - Boosts armor rating temporarily after using repair kits
+
+----
+
+//notes: Major & Tactical Furniture tags:furniture,major,buff,tactical
+wishlist:item=scopingStation#notes: Scoping Station (Major) - Marks distant targets and amplifies weakpoint multiplier
+wishlist:item=scrapperStation#notes: Scrapper Station (Major) - Restores substantial hull health upon sinking enemy ships
+wishlist:item=riggingStation#notes: Rigging Station (Major) - Restores hull continuously when health drops below 20%
+wishlist:item=firstAidStation#notes: First Aid Station (Major) - Enhances repair efficiency and fleet support capabilities
+wishlist:item=warDrums#notes: War Drums (Major) - Drastically reduces stamina consumption during trim sprint
+wishlist:item=gunnersQuadrant#notes: Gunner´s Quadrant (Major) - Improves cannon projectile speed and trajectory
+wishlist:item=waterTank#notes: Water Tank (Major) - Speeds up stamina regeneration rate for swift maneuvering
+wishlist:item=culverinWorks1#notes: Culverin Works I (Offense) - Amplifies elemental and raw damage of culverins
+wishlist:item=demicannonWorks1#notes: Demicannon Works I (Offense) - Boosts demicannon range and severe flooding chances
+wishlist:item=mortarGrinder1#notes: Mortar Grinder I (Offense) - Increases mortar muzzle velocity and explosion radius
+
+----
+
+//notes: Ascension & Refining Materials tags:materials,refining,ascension,trade
+wishlist:item=upgradeParts#notes: Upgrade Parts - Essential component for ship and equipment rank upgrades
+wishlist:item=ascensionModule#notes: Ascension Module - Crucial component required for Tier 6 and Mythic ascension
+wishlist:item=precisionDrillingBit#notes: Precision Drilling Bit - High-precision machining material for elite weaponry
+wishlist:item=torsionSpring#notes: Torsion Spring - Tension mechanism component for ballistas and springloaders
+wishlist:item=castingSand#notes: Casting Sand - Crucial foundry material for smelting advanced naval alloys
+wishlist:item=purifiedSaltpeter#notes: Purified Saltpeter - Refined compound for crafting military-grade explosives
+
+----
+
+//notes: World Event & Mythic Chests tags:chests,boss,event,loot
+wishlist:item=soleilRoyalTreasureChest#notes: Soleil Royal Treasure Chest - High-tier loot from the flagship Soleil Royal
+wishlist:item=bloodiedStrongbox#notes: Bloodied Strongbox - Sealed contraband strongbox acquired from fierce combat
+wishlist:item=azureStrongbox#notes: Azure Strongbox - Protected merchant convoy safe containing maritime treasures

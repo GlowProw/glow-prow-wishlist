@@ -1,0 +1,83 @@
+title:Glow Prow 全功能範例與綜合測試願望清單
+description:一份綜合性全品類範例願望清單，涵蓋長炮、半加農炮、攻城臼炮、魚雷、火箭等主流武器及多階改裝（基礎/高級/特殊/傳奇），精選黑王子與銜尾蛇等核心護甲，搭配增傷與生存家具、主力船體、稀有素材與世界寶箱，展示詞條（perks）與改裝（mods）組合推薦。
+version:1.2.0
+author:Glow Prow Team
+author_url:https://github.com/GlowProw/glow-prow-wishlist
+update_url:https://raw.githubusercontent.com/GlowProw/glow-prow-wishlist/main/test-wishlist/wishlist.zh-TW.txt
+update_url:https://cdn.jsdelivr.net/gh/GlowProw/glow-prow-wishlist@main/test-wishlist/wishlist.zh-TW.txt
+
+//notes: 主力戰艦與核心船身配置 tags:ships,build,pvp,pve
+wishlist:item=brigantine#notes: 破艦船 (雙桅帆船) - 衝撞追擊與高機動主力，進水增傷核心
+wishlist:item=snow#notes: 先鋒艦 (尖首貨船) - 堅毅肉盾，格擋回復與承傷防禦核心
+wishlist:item=sambuk#notes: 縱火狂 (桑布克船) - 範圍點燃與高爆發火傷主力
+wishlist:item=barque#notes: 守護艦 (三桅帆船) - 艦隊治療與持久航行支援船
+wishlist:item=padewakang#notes: 炸彈船 (帕德瓦坎船) - 爆炸傷害加成與攻城迫擊炮特化
+wishlist:item=cutter#notes: 治療船 (巡航快艇) - 輕便敏捷的小型支援快艇
+
+----
+
+//notes: 長炮與多階改裝組合 tags:weapons,culverin,pvp,pve
+wishlist:item=culverin1&mods=basic.antiBlast,advanced.antiBlast,special.antiBlast#notes: 長炮 I - 防爆改裝測試組
+wishlist:item=culverin2&mods=basic.antiBlast,advanced.antiBlast,special.antiBlast#notes: 長炮 II - 中階三重防爆配置
+wishlist:item=culverin3&mods=basic.antiBlast,advanced.antiBlast,special.antiBlast#notes: 長炮 III - 高階滿防爆改裝
+wishlist:item=tearingCulverin3&perks=tearing&mods=basic.antiBlast,advanced.rapidReload#notes: 撕裂型長炮 III - 附帶撕裂詞條與快速裝填
+wishlist:item=basilisk3&perks=raider,piercing&mods=basic.firepower,advanced.direPiercing,special.deathblow#notes: 蛇怪 III - 劫掠穿刺雙詞條，危急穿刺與致命一擊特殊改裝
+wishlist:item=thunderDragonCannon&perks=superheated,tearing&mods=special.deathblow#notes: 雷龍大炮 - 附帶過熱與撕裂詞條，特殊致命改裝，大船多炮門觸發率極高
+wishlist:item=fireCulverin3&perks=burning&mods=basic.incendiary,advanced.swift#notes: 火焰型長炮 III - 燃燒詞條與燃燒改裝，配合迅敏提速
+
+----
+
+//notes: 半加農炮與近戰進水爆發 tags:weapons,demicannon,brawling,flooding
+wishlist:item=demicannon3&mods=basic.firepower,advanced.firepower#notes: 半加農炮 III - 基礎+高級雙火力改裝，近距離碎艦
+wishlist:item=floodingDemicannon3&perks=flooding&mods=basic.flood,advanced.direFlooding#notes: 進水型半加農炮 III - 快速施加進水異常狀態
+wishlist:item=carronade&perks=flooding,piercing&mods=advanced.direFlooding,special.deathblow#notes: 卡倫臼炮 - 雙高階進水穿刺詞條，傳奇級近距離霸主
+
+----
+
+//notes: 攻城火器、迫擊炮與弩炮 tags:weapons,artillery,siege,distance
+wishlist:item=twinWinchBallista&perks=piercing,unison&mods=advanced.direPiercing,special.deathblow#notes: 雙絞盤弩炮 - 超遠狙擊穿刺，蓄力弱點爆發
+wishlist:item=leFleau&perks=explosive&mods=basic.direExplosive,advanced.antiBlast#notes: 「病變」 - 投射致命毒雲與大範圍爆炸
+wishlist:item=leopold3&perks=blast&mods=basic.direExplosive,advanced.direExplosive#notes: 獵豹 III - 經典高空彈道大範圍水面轟擊
+wishlist:item=dardanellesGun&perks=unison,explosive&mods=advanced.firepower,special.deathblow#notes: 達達尼爾投石炮 - 甲板四聯裝齊射轟擊炮，瞬間清掃群艦
+wishlist:item=rahmasLegacy&perks=flooding&mods=basic.swift,advanced.direFlooding#notes: 拉赫瑪的遺志 - 水下高速魚雷，給敵船製造災難性破口
+wishlist:item=blueSpecter&perks=burning,superheated&mods=basic.incendiary#notes: 藍色幽靈 - 船首超高溫幽靈海火，近戰融化外甲
+
+----
+
+//notes: 核心傳奇外甲與減傷配置 tags:armor,defense,pvp,survivability
+wishlist:item=blackPrince#notes: 黑王子 - 瀕死 33% 生命值以下觸發 50% 極高全傷害減免，PVP翻盤神甲
+wishlist:item=ouroboros#notes: 銜尾蛇 - 防禦格擋吸收並恢復船身生命值，獨狼單挑與消耗戰核心
+wishlist:item=wrathfulWard#notes: 狂怒之護 - 船身被擊中受擊釋放劇毒煙霧，有效驅趕衝撞貼身敵艦
+wishlist:item=wailingWard#notes: 哀嚎之護 - 強力免疫環境毒素與瘟疫艦隊毒雲腐蝕
+wishlist:item=royalCustodian#notes: 皇家護衛 - 修復後短時間內提升裝甲防禦力，艦隊混戰高性價比裝甲
+
+----
+
+//notes: 大型與進攻戰術家具 tags:furniture,major,buff,tactical
+wishlist:item=scopingStation#notes: 觀測站 (大型家具) - 標記遠距離敵艦並顯著提升弱點打擊倍率
+wishlist:item=scrapperStation#notes: 廢料站 (大型家具) - 擊毀敵船後立即按比例恢復自身船身生命值
+wishlist:item=riggingStation#notes: 索具檯 (大型家具) - 船身生命值低於 20% 時持續高效自我修復
+wishlist:item=firstAidStation#notes: 急救站 (大型家具) - 提升修理武器效率並強化團隊維修範圍
+wishlist:item=warDrums#notes: 戰鼓 (大型家具) - 降低全船耐力消耗，長途衝刺與機動作戰必備
+wishlist:item=gunnersQuadrant#notes: 槍炮手分部 (大型家具) - 顯著縮短火炮初速時間並校準遠距離彈道落點
+wishlist:item=waterTank#notes: 水槽 (大型家具) - 加快耐力自然恢復速率並提升加速響應
+wishlist:item=culverinWorks1#notes: 長炮工事 I (進攻家具) - 提升所有側舷長炮的基礎與元素傷害
+wishlist:item=demicannonWorks1#notes: 半加農工事 I (進攻家具) - 提升半加農炮致命進水撕裂幾率與射程
+wishlist:item=mortarGrinder1#notes: 磨床（迫擊炮） I (進攻家具) - 加快迫擊炮彈道飛行初速與打擊範圍
+
+----
+
+//notes: 核心飛升晉階素材與貴重物資 tags:materials,refining,ascension,trade
+wishlist:item=upgradeParts#notes: 升級部件 - 艦船升階與武器晉階的核心基礎組件
+wishlist:item=ascensionModule#notes: 晉升模組 - 6階飛升與傳奇等級裝備突破的核心模組
+wishlist:item=precisionDrillingBit#notes: 精密鑽頭 - 頂級海盜工坊與精密火器製造消耗材料
+wishlist:item=torsionSpring#notes: 扭簧 - 強力弩炮、彈射器與高張力機械零件鍛造材料
+wishlist:item=castingSand#notes: 鑄砂 - 高溫精煉稀有合金與強化外甲的關鍵鑄造礦物
+wishlist:item=purifiedSaltpeter#notes: 純化硝石 - 製造大威力高級火藥與高爆炸藥的精煉原料
+
+----
+
+//notes: 世界事件與神話領主寶箱 tags:chests,boss,event,loot
+wishlist:item=soleilRoyalTreasureChest#notes: 皇家太陽號財寶箱 - 擊沉法國超級無畏戰列艦掉落的高價值財寶箱
+wishlist:item=bloodiedStrongbox#notes: 血色保險箱 - 走私者行動與海盜對決獲得的高價值密封保險箱
+wishlist:item=azureStrongbox#notes: 蔚藍保險箱 - 東印度海域公會護航艦隊藏寶箱
